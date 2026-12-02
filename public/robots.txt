@@ -2,5 +2,4 @@
 User-agent: *
 Allow: /
 
-# Once your final domain is confirmed, add your sitemap URL below:
-# Sitemap: https://your-domain.com/sitemap.xml
+Sitemap: https://jasmine-jalaldeen.vercel.app/sitemap.xml
