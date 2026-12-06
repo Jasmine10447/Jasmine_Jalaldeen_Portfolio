@@ -1,0 +1,14 @@
+* [33ma9d9cd8[m[33m ([m[1;36mHEAD[m[33m -> [m[1;32mmain[m[33m)[m Updated index.html with new content and styling changes.
+[31m|[m * [33ma190d53[m[33m ([m[1;31morigin/main[m[33m, [m[1;31morigin/HEAD[m[33m)[m Update SEO metadata and add sitemap for improved search visibility
+[31m|[m * [33m74aea48[m Add Google Site Verification meta tag for SEO
+[31m|[m * [33m63d6633[m Enhance SEO and metadata in index.html for improved visibility and sharing
+[31m|[m *   [33mae59c53[m Merge branch 'main' of https://github.com/Jasmine10447/Jasmine_Jalaldeen_Portfolio
+[31m|[m [33m|[m[31m\[m  
+[31m|[m [33m|[m[31m/[m  
+[31m|[m[31m/[m[33m|[m   
+* [33m|[m [33mf32b9ee[m Update portfolio content and navbar logo
+[34m|[m * [33mfa2a977[m Add favicon, robots.txt, and site.webmanifest for portfolio
+[34m|[m[34m/[m  
+* [33m2be7dd2[m Fix TimelineEntry skills type
+* [33md0fbff2[m Add MIT License to the project
+* [33m444f472[m Add professional portfolio README and preview image
