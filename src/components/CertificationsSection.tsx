@@ -82,15 +82,11 @@ export const CertificationsSection: React.FC = () => {
   const visibleBadges = showAll ? filteredBadges : filteredBadges.slice(0, 8);
 
   return (
-    <section id="certifications" className="py-20 border-t border-slate-800/80 relative">
+    <section id="certifications" className="mt-8 py-20 relative before:content-[''] before:absolute before:top-4 before:inset-x-0 before:border-t before:border-slate-800/80">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
 
         <div className="max-w-3xl mb-10">
-          <div className="flex items-center gap-2 text-xs font-mono text-cyan-400 mb-2">
-            <span>07</span>
-            <span aria-hidden="true">/</span>
-            <span className="uppercase tracking-wider">Industry Credentials</span>
-          </div>
+
           <h2 className="text-2xl sm:text-3xl font-bold tracking-tight text-white">
             Credentials
           </h2>
@@ -248,6 +244,9 @@ export const CertificationsSection: React.FC = () => {
     </section>
   );
 };
+
+
+
 
 
 

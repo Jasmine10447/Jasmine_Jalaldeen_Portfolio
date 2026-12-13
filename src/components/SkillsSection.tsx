@@ -1,5 +1,6 @@
 import React, { useState } from 'react';
 import { skillCategories } from '../data/portfolioData';
+import { CertificationsSection } from './CertificationsSection';
 import { 
   Network, 
   GitFork, 
@@ -164,7 +165,7 @@ export const SkillsSection: React.FC = () => {
                         {skill.tags.map((tag, idx) => (
                           <React.Fragment key={tag}>
                             <span className="hover:text-slate-300">{tag}</span>
-                            {idx < skill.tags.length - 1 && <span className="text-slate-700">Ã‚Â·</span>}
+                            {idx < skill.tags.length - 1 && <span className="text-slate-700">·</span>}
                           </React.Fragment>
                         ))}
                       </div>
@@ -178,8 +179,10 @@ export const SkillsSection: React.FC = () => {
         </div>
 
       </div>
+      <CertificationsSection />
     </section>
   );
 };
+
 
 

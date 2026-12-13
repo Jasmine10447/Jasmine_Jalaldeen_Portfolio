@@ -5,7 +5,6 @@ import { AboutSection } from './components/AboutSection';
 import { SkillsSection } from './components/SkillsSection';
 import { ProjectsSection } from './components/ProjectsSection';
 import { AchievementsSection } from './components/AchievementsSection';
-import { CertificationsSection } from './components/CertificationsSection';
 import { ExperienceSection } from './components/ExperienceSection';
 import { ContactSection } from './components/ContactSection';
 import { Footer } from './components/Footer';
@@ -37,12 +36,7 @@ export default function App() {
 
         {/* 06. Achievements */}
         <AchievementsSection />
-
-        {/* 06. Professional Certifications & Roadmap */}
-        <CertificationsSection />
-
-
-        {/* 09. Transmission Uplink & Contact Channels */}
+{/* 09. Transmission Uplink & Contact Channels */}
         <ContactSection />
       </main>
 
@@ -51,6 +45,7 @@ export default function App() {
 </div>
   );
 }
+
 
 
 

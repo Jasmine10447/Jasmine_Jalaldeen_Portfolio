@@ -36,7 +36,7 @@ export const ProjectsSection: React.FC = () => {
   };
 
   return (
-    <section id="projects" className="py-20 border-t border-slate-800/80 relative">
+    <section id="projects" className="py-20 relative before:content-[''] before:absolute before:-top-8 before:inset-x-0 before:border-t before:border-slate-800/80">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         
         {/* Section Header */}
@@ -325,6 +325,9 @@ export const ProjectsSection: React.FC = () => {
     </section>
   );
 };
+
+
+
 
 
 

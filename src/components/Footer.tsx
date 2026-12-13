@@ -1,4 +1,4 @@
-﻿import React from 'react';
+import React from 'react';
 import { portfolioConfig } from '../data/portfolioData';
 import { Network, ArrowUp, Github, Linkedin, Mail, FileText } from 'lucide-react';
 
@@ -32,7 +32,6 @@ export const Footer: React.FC = () => {
             <a href="#skills" className="hover:text-cyan-400 transition-colors">Skills</a>
             <a href="#projects" className="hover:text-cyan-400 transition-colors">Projects</a>
             <a href="#achievements" className="hover:text-cyan-400 transition-colors">Achievements</a>
-            <a href="#certifications" className="hover:text-cyan-400 transition-colors">Credentials</a>
             <a href="#contact" className="hover:text-cyan-400 transition-colors">Contact</a></div>
 
           {/* Social and Top */}
@@ -75,11 +74,11 @@ export const Footer: React.FC = () => {
         {/* Copyright notice & Vercel deployment badge */}
         <div className="pt-8 flex flex-col sm:flex-row sm:items-center justify-between gap-4 text-xs font-mono text-slate-400">
           <div>
-            Â© 2026 {portfolioConfig.personalInfo.name}. All rights reserved.
+            © 2026 {portfolioConfig.personalInfo.name}. All rights reserved.
           </div>
           <div className="flex items-center gap-2 text-slate-400">
             <span>Enterprise NOC Visual Architecture</span>
-            <span>Â·</span>
+            <span>·</span>
             <span>Deployable on Vercel</span>
           </div>
         </div>
@@ -88,6 +87,7 @@ export const Footer: React.FC = () => {
     </footer>
   );
 };
+
 
 
 

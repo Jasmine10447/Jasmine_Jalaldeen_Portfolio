@@ -60,7 +60,7 @@ export const ContactSection: React.FC = () => {
             Initiate Contact & Discuss Infrastructure Roles
           </h2>
           <p className="mt-2 text-base text-slate-300 leading-relaxed">
-            I am actively interviewing for Network Engineering internships, junior NOC technician roles, and systems/infrastructure engineering opportunities. Reach out directly or dispatch a transmission below.
+            I am actively seeking for Network Engineering internships, junior NOC technician roles, and systems/infrastructure engineering opportunities. Reach out directly or dispatch a transmission below.
           </p>
         </div>
 

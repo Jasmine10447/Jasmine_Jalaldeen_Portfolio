@@ -19,7 +19,6 @@ export const Navbar: React.FC = () => {
     { label: 'Skills', href: '#skills' },
     { label: 'Projects', href: '#projects' },
     { label: 'Achievements', href: '#achievements' },
-    { label: 'Credentials', href: '#certifications' },
     { label: 'Contact', href: '#contact' },
   ];
 
@@ -27,7 +26,7 @@ export const Navbar: React.FC = () => {
     const handleScroll = () => {
       setIsScrolled(window.scrollY > 20);
 
-      const sections = ['hero', 'about', 'experience', 'skills', 'projects', 'achievements', 'certifications', 'contact'];
+      const sections = ['hero', 'about', 'experience', 'skills', 'projects', 'achievements', 'contact'];
       const scrollPosition = window.scrollY + 120;
 
       for (const sectionId of sections) {
@@ -157,6 +156,7 @@ export const Navbar: React.FC = () => {
     </header>
   );
 };
+
 
 
 
